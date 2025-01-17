@@ -39,7 +39,7 @@ IAM is a service that helps securely control access to AWS resources.
 
 6. Elastic Compute Cloud (EC2):
 
-EC2 provides scalable virtual servers (instances) in the cloud.
+Amazon Elastic Compute Cloud (EC2) is a web service that allows users to create and run virtual machines (instances) in the cloud
 
 - AWS Budget Setup:  
   Allows setting custom budget limits to monitor AWS spending.
