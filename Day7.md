@@ -36,18 +36,19 @@ Day 7 Highlights: Elastic Load Balancing & Scalability
 ---
 
 39. Why Use a Load Balancer?
-        1. Distributes Traffic Efficiently
+
+    1. Distributes Traffic Efficiently
             Spreads user requests across multiple backend servers (instances), preventing any single server from being overwhelmed.
-        2. Improves Application Availability & Fault Tolerance
+    2. Improves Application Availability & Fault Tolerance
             If one server fails, the load balancer redirects traffic to healthy instances, ensuring high availability.
-        3. Enhances Performance & Scalability
+    3. Enhances Performance & Scalability
             Load balancers can direct traffic based on factors like server health, geographic location, and response time, improving user experience.
-        4. Supports Auto Scaling
+    4. Supports Auto Scaling
             Works with Auto Scaling Groups to dynamically add or remove instances based on traffic demand.
-        5. Increases Security
+    5. Increases Security
             Can terminate SSL/TLS connections, offloading encryption and decryption from backend servers.
             Protects applications from DDoS attacks by controlling traffic.
-        6. Enables Session Persistence
+    6. Enables Session Persistence
             Directs a user’s requests to the same server during a session (useful for applications requiring stateful connections).
 
 ---
