@@ -1,5 +1,3 @@
----
-
 Day 7 Highlights: Elastic Load Balancing & Scalability
 
 35. Elastic Load Balancing & Scalability
@@ -38,29 +36,28 @@ Day 7 Highlights: Elastic Load Balancing & Scalability
 ---
 
 39. Why Use a Load Balancer?
-1. Distributes Traffic Efficiently  
-   - Spreads requests across multiple backend servers.  
-2. Improves Availability & Fault Tolerance  
-   - Redirects traffic if a server fails, ensuring uptime.  
-3. Enhances Performance & Scalability  
-   - Routes traffic based on health, location, and response time.  
-4. Supports Auto Scaling  
-   - Works with ASGs to dynamically adjust resources.  
-5. Increases Security  
-   - Handles SSL/TLS termination and protects against DDoS attacks.  
-6. Enables Session Persistence  
-   - Routes a user’s session to the same backend instance if needed.  
+        1. Distributes Traffic Efficiently
+            Spreads user requests across multiple backend servers (instances), preventing any single server from being overwhelmed.
+        2. Improves Application Availability & Fault Tolerance
+            If one server fails, the load balancer redirects traffic to healthy instances, ensuring high availability.
+        3. Enhances Performance & Scalability
+            Load balancers can direct traffic based on factors like server health, geographic location, and response time, improving user experience.
+        4. Supports Auto Scaling
+            Works with Auto Scaling Groups to dynamically add or remove instances based on traffic demand.
+        5. Increases Security
+            Can terminate SSL/TLS connections, offloading encryption and decryption from backend servers.
+            Protects applications from DDoS attacks by controlling traffic.
+        6. Enables Session Persistence
+            Directs a user’s requests to the same server during a session (useful for applications requiring stateful connections).
 
 ---
 
 40. Types of AWS Load Balancers
-| Load Balancer Type | Layer | Key Features |
-|--------------------|-------|--------------|
-| Classic Load Balancer (CLB) | L4 (TCP/HTTP) | Basic legacy load balancing, no advanced features. |
-| Application Load Balancer (ALB) | L7 (HTTP/HTTPS) | Advanced routing, host-based & path-based routing, microservices-friendly. |
-| Network Load Balancer (NLB) | L4 (TCP/UDP) | Handles millions of requests/sec, low latency, optimized for TCP/UDP workloads. |
-| Gateway Load Balancer (GLB) | L3/L4 | Load balancing for security appliances (firewalls, intrusion detection). |
 
+        Classic Load Balancer (CLB) → Basic L4 (TCP/HTTP) balancing.
+        Application Load Balancer (ALB) → L7 (HTTP/HTTPS) with advanced routing.
+        Network Load Balancer (NLB) → High-performance L4 (TCP/UDP) balancing.
+        Gateway Load Balancer (GLB) → Load balancing for firewalls and security appliances.
 ---
 
 41. Application Load Balancer (ALB) Creation
