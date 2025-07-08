@@ -1,6 +1,6 @@
 AWS S3 - Simplified Explanation 
 
-What is S3? 
+46. What is S3? 
 Amazon S3 (Simple Storage Service) is a cloud-based storage system where you can store and manage files (called objects) inside containers called buckets.  
 
 Common Use Cases for S3 
@@ -14,8 +14,8 @@ Common Use Cases for S3
 
 ---
 
-S3 Storage Classes (Cost vs. Access Frequency) 
-S3 offers different storage options depending on how often you need access:  
+47. S3 Storage Classes (Cost vs. Access Frequency) 
+    S3 offers different storage options depending on how often you need access:  
 
 1. S3 Standard→ Best for frequently accessed data (high performance, high cost).  
 2. S3 Intelligent-Tiering→ Automatically moves data to cheaper tiers if access is infrequent.  
@@ -26,7 +26,7 @@ S3 offers different storage options depending on how often you need access:
 
 ---
 
-S3 Buckets 
+48. S3 Buckets 
 - A bucketis like a folder that stores objects (files).  
 - Buckets must have globally unique namesacross AWS.  
 - They are created within a specific AWS region.  
@@ -39,7 +39,7 @@ Bucket Naming Rules:
 
 ---
 
-S3 Objects (Files in S3) 
+49. S3 Objects (Files in S3) 
 - Objects are files stored inside a bucket (e.g., images, videos, logs).  
 - Each object has a unique key(filename) inside a bucket.  
 - The maximum file size for an object is 5TB.  
@@ -53,7 +53,7 @@ s3://my-bucket/docs/report.pdf
 
 ---
 
-S3 Bucket Policies & Access Control 
+50. S3 Bucket Policies & Access Control 
 AWS provides two ways to control access:  
 
 1. User-Based Policies (IAM Policies) 
@@ -65,14 +65,14 @@ AWS provides two ways to control access:
 
 Examples: 
 - Public Access→ Use a Bucket Policyto allow public file access.  
-- EC2 Access→ Use an IAM Roleto allow an EC2 instance to read/write from S3.  
+- EC2 Access→ Use an IAM Rolen to allow an EC2 instance to read/write from S3.  
 - Cross-Account Access→ Use a Bucket Policyto share data between AWS accounts.  
 
 Security Tip:Enable Block Public Accessto prevent unauthorized data exposure.  
 
 ---
 
-S3 Static Website Hosting 
+51. S3 Static Website Hosting 
 - You can host a static website(HTML, CSS, JS) directly on S3.  
 - The website will be accessible via:  
   ```
@@ -105,3 +105,5 @@ Hands-On Activities Completed
 ---
 
 This summary simplifies all the key learnings from Day 9of your AWS journey! 🚀
+
+

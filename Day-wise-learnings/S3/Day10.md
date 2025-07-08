@@ -103,5 +103,5 @@ Acts as a bridge between on-premises storage and S3 in the cloud.
 ✔️ OpsHub – Desktop app to manage Snow Family devices.  
 ✔️ Storage Gateway – Hybrid cloud storage solution to extend on-premises data to AWS.  
 
----
+
 

@@ -59,7 +59,7 @@ Auto Scaling in AWS has four main strategies:
 
 ---
 
-ELB vs. ASG  
+46. ELB vs. ASG  
 
 - Elastic Load Balancer (ELB) → Distributes traffic to multiple servers, ensuring no single server is overloaded.  
   - Supports multiple Availability Zones.  
