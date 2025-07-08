@@ -82,8 +82,3 @@ EMR vs AWS Glue vs Redshift
 Amazon EMR is ideal when you need a **powerful**, **scalable**, and **cost-efficient** platform to process **large datasets** using open-source tools like **Spark**, **Hive**, and **Hadoop** — while retaining **full control over compute, memory, and cluster configuration**.
 
 ```
-
----
-
-Let me know if you'd like me to package all `.md` files into a ZIP archive for easy download.
-```
