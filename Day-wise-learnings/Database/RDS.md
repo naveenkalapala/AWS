@@ -1,7 +1,4 @@
 
-````markdown
-Amazon RDS Overview
-
 What is Amazon RDS?
 
 **RDS** stands for **Relational Database Service**.  
