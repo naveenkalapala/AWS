@@ -76,20 +76,20 @@ A Redshift deployment is called a **cluster**, made up of:
 
 Common Use Cases:
 
-|-------------------------------------------------------------------------|
+
 | Use Case                         | Why Redshift?                        |
 | -------------------------------- | ------------------------------------ |
 | Analytics on big data            | Fast, scalable SQL-based analysis    |
 | Business intelligence dashboards | Integrates with QuickSight/Tableau   |
 | Event logs, clickstream analysis | Handles billions of rows efficiently |
 | Financial reporting              | Secure, reliable, accurate queries   |
-|-------------------------------------------------------------------------|
+
 
 ---
 
 Redshift vs RDS vs Athena:
 
-|------------------------------------------------------------------------------------------|
+
 | Feature        | Redshift       | RDS (e.g., MySQL, PostgreSQL) | Athena                 |
 | -------------- | -------------- | ----------------------------- | ---------------------- |
 | Query Type     | OLAP           | OLTP (transactional)          | Ad-hoc queries         |
@@ -97,7 +97,7 @@ Redshift vs RDS vs Athena:
 | Storage Format | Columnar       | Row-based                     | File-based (on S3)     |
 | Use Case       | Reporting / BI | Application backend           | Query logs and files   |
 | Scaling        | Cluster-based  | Instance-based                | Serverless             |
-|------------------------------------------------------------------------------------------|
+
 
 ---
 
